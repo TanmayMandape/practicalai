@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+python-multipart
+langchain
+langchain-community
+langchain-chroma
+langchain-groq
+langchain-text-splitters
+langchain-core
+chromadb
+pymupdf
+pytesseract
+pdf2image
+Pillow
+python-dotenv
+groq

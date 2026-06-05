@@ -1,0 +1,21 @@
+# Python
+.env
+__pycache__/
+*.pyc
+*.pyo
+chroma_db/
+uploads/
+*.egg-info/
+
+# Node
+node_modules/
+dist/
+.next/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
